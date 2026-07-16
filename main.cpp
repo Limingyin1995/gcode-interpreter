@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hello, gcode-interpreter!" << std::endl;
+    std::cout << "HELLO HUMAN" << std::endl;
     return 0;
 }
